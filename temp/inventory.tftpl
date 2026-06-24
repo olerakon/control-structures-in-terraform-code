@@ -1,0 +1,14 @@
+[web]
+%{ for vm in web ~}
+${vm.name} ansible_host=${vm.external_ip} fqdn=${vm.fqdn}
+%{ endfor ~}
+
+[db]
+%{ for vm in db ~}
+${vm.name} ansible_host=${vm.external_ip} fqdn=${vm.fqdn}
+%{ endfor ~}
+
+[storage]
+%{ for vm in storage ~}
+${vm.name} ansible_host=${vm.external_ip} fqdn=${vm.fqdn}
+%{ endfor ~}
