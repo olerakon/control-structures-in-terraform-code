@@ -489,6 +489,11 @@ provider "yandex" {
 
 ![4](/4.png)
 
+Удаление всех ресурсов
+
+![4.1](/4.1.png)
+
+Ссылка на ветку https://github.com/olerakon/control-structures-in-terraform-code/tree/terraform-03
 
 ------
 
